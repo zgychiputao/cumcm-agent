@@ -1,0 +1,75 @@
+{
+  "method": {
+    "fit_range_cm-1": [
+      1000,
+      4000
+    ],
+    "baseline": "Gaussian sigma=90 samples",
+    "n_Si": 3.42,
+    "n_SiC": 2.55,
+    "single_model": "fundamental sinusoid (first-return/two-beam approximation)",
+    "multi_model": "four harmonics with geometric q decay"
+  },
+  "attachments": {
+    "1": {
+      "material": "SiC",
+      "angle_deg": 10.0,
+      "points_used": 6222,
+      "range_cm-1": [
+        1000.392,
+        3999.64
+      ],
+      "multi_beam_detected": false,
+      "rmse_improvement_fraction": 0.027803028355668502,
+      "multi_thickness_um": 8.04792943962844,
+      "single_thickness_um": 8.081024158420558,
+      "harmonic_q": 0.007824211140323832
+    },
+    "2": {
+      "material": "SiC",
+      "angle_deg": 15.0,
+      "points_used": 6222,
+      "range_cm-1": [
+        1000.392,
+        3999.64
+      ],
+      "multi_beam_detected": true,
+      "rmse_improvement_fraction": 0.028298136322042033,
+      "multi_thickness_um": 7.959426264218066,
+      "single_thickness_um": 7.999862496756116,
+      "harmonic_q": 0.6483286684019388
+    },
+    "3": {
+      "material": "Si",
+      "angle_deg": 10.0,
+      "points_used": 6222,
+      "range_cm-1": [
+        1000.392,
+        3999.64
+      ],
+      "multi_beam_detected": true,
+      "rmse_improvement_fraction": 0.010327460957960777,
+      "multi_thickness_um": 5.123567686260782,
+      "single_thickness_um": 5.1235676862607065,
+      "harmonic_q": 0.8499999291470447
+    },
+    "4": {
+      "material": "Si",
+      "angle_deg": 15.0,
+      "points_used": 6222,
+      "range_cm-1": [
+        1000.392,
+        3999.64
+      ],
+      "multi_beam_detected": true,
+      "rmse_improvement_fraction": 0.0113705572085262,
+      "multi_thickness_um": 5.1316751589002365,
+      "single_thickness_um": 5.131675158900304,
+      "harmonic_q": 0.5978319802351677
+    }
+  },
+  "silicon_mean_thickness_um": 5.127621422580509,
+  "silicon_angle_difference_pct": 0.15811371338281074,
+  "sic_mean_corrected_thickness_um": 8.003677851923253,
+  "max_sensitivity_abs_pct": 1.0207766926806805
+}

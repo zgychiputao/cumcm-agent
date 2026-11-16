@@ -1,0 +1,3 @@
+﻿file,angle_deg,outliers_replaced_full_spectrum,fit_min_cm-1,fit_max_cm-1,n_points,n_peaks,n_valleys,median_peak_spacing_cm-1,peak_initial_thickness_um
+附件1.xlsx,10.0,171,1500.0,3500.0,4148,8,7,252.6289999999999,7.629291841634783
+附件2.xlsx,15.0,164,1500.0,3500.0,4148,8,7,254.558,7.592283728148676

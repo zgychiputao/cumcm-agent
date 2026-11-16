@@ -1,0 +1,9 @@
+openai-agents
+openai
+pydantic>=2
+python-dotenv
+pymupdf
+pandas
+scipy
+matplotlib
+openpyxl

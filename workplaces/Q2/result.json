@@ -1,0 +1,118 @@
+{
+  "status": "completed",
+  "completed_tasks": [
+    "读取附件1和附件2并提取波数、反射率",
+    "Hampel异常点处理与Savitzky-Golay平滑极值检测",
+    "由相邻峰间距计算厚度初值",
+    "附件无折射率数据时采用n=2.60常数近似",
+    "建立缓变基线与干涉项的非线性最小二乘模型",
+    "分别拟合10°与15°数据",
+    "计算RMSE、MAE、R²及残差诊断",
+    "生成1–30 μm全局SSE扫描曲线并检查局部唯一性",
+    "完成左右半区交叉验证、厚度±0.01 μm及折射率±1%敏感性分析",
+    "比较双角度厚度一致性"
+  ],
+  "key_results": {
+    "fits": [
+      {
+        "file": "附件1.xlsx",
+        "angle_deg": 10.0,
+        "n_assumed": 2.6,
+        "fit_min_cm-1": 1500.0,
+        "fit_max_cm-1": 3500.0,
+        "n_points": 4148,
+        "outliers_replaced_full_spectrum": 171,
+        "n_peaks": 8,
+        "n_valleys": 7,
+        "median_peak_spacing_cm-1": 252.6289999999999,
+        "peak_initial_thickness_um": 7.629291841634783,
+        "fitted_thickness_um": 7.9398017159200425,
+        "left_half_thickness_um": 8.044624633104949,
+        "right_half_thickness_um": 7.392970264777301,
+        "half_range_difference_um": 0.6516543683276481,
+        "second_to_best_local_minimum_sse_ratio": 23.777330109845074,
+        "bootstrap_std_um": 0.030013567648836812,
+        "ci95_low_um": 7.871287049517679,
+        "ci95_high_um": 7.9958503254780195,
+        "rmse": 0.08838896707781287,
+        "mae": 0.06501191597249209,
+        "r2": 0.9903146510974545,
+        "residual_mean": -9.981515239330048e-15,
+        "residual_lag1": 0.9879066485746123
+      },
+      {
+        "file": "附件2.xlsx",
+        "angle_deg": 15.0,
+        "n_assumed": 2.6,
+        "fit_min_cm-1": 1500.0,
+        "fit_max_cm-1": 3500.0,
+        "n_points": 4148,
+        "outliers_replaced_full_spectrum": 164,
+        "n_peaks": 8,
+        "n_valleys": 7,
+        "median_peak_spacing_cm-1": 254.558,
+        "peak_initial_thickness_um": 7.592283728148676,
+        "fitted_thickness_um": 7.901098076696571,
+        "left_half_thickness_um": 7.947571634361596,
+        "right_half_thickness_um": 7.3679362974156835,
+        "half_range_difference_um": 0.5796353369459126,
+        "second_to_best_local_minimum_sse_ratio": 12.743514837248043,
+        "bootstrap_std_um": 0.04393944542768659,
+        "ci95_low_um": 7.812790318791088,
+        "ci95_high_um": 7.967505304372988,
+        "rmse": 0.1236264696073818,
+        "mae": 0.086227164886919,
+        "r2": 0.9828662878882324,
+        "residual_mean": -4.625037093906149e-17,
+        "residual_lag1": 0.9934897013653143
+      }
+    ],
+    "combined_thickness_um": 7.92748848138332,
+    "combined_standard_error_um": 0.024783620241120838,
+    "combined_approx_ci95_um": [
+      7.878912585710723,
+      7.976064377055917
+    ],
+    "two_angle_relative_difference_pct": 0.48865455536195046,
+    "refractive_index_sensitivity_change_pct": {
+      "附件1.xlsx": {
+        "min": -0.9944692118577736,
+        "max": 1.014695971038937
+      },
+      "附件2.xlsx": {
+        "min": -0.9998603261604289,
+        "max": 1.020365903544529
+      }
+    },
+    "peak_threshold_thickness_range_um": {
+      "附件1.xlsx": {
+        "min": 7.629291841634783,
+        "max": 7.629291841634783
+      },
+      "附件2.xlsx": {
+        "min": 7.592283728148676,
+        "max": 7.592283728148676
+      }
+    },
+    "model_note": "附件未含独立折射率数据，按task.json许可采用n=2.60常数近似；绝对厚度受该假设支配。"
+  },
+  "generated_files": [
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\fit_summary.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\extrema.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\sensitivity.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\sse_scan.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\spectral_fits.png",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\residuals.png",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\refractive_index_sensitivity.png",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\sse_scan.png",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\table1_preprocessing.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\table2_fit_metrics.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\table3_reliability.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\outputs\\table4_combined_thickness.csv",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\analysis_q2.py",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\workplaces\\Q2\\result.json"
+  ],
+  "exceptions": [
+    "残差均值近零且拟合优度高，但一阶自相关系数约0.99，残差并非随机分布，说明常数折射率与简化包络仍留下系统结构；自举区间主要反映统计波动，未完全覆盖折射率模型误差。"
+  ]
+}

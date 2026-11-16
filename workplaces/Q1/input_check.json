@@ -1,0 +1,83 @@
+{
+  "status": "blocked_missing_input",
+  "checked_location": "C:\\Users\\15389\\Documents\\cumcm-agent\\data",
+  "files_found": [
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件1.xlsx",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件2.xlsx",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件3.xlsx",
+    "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件4.xlsx"
+  ],
+  "spectra": [
+    {
+      "file": "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件1.xlsx",
+      "sheet": "Sheet1",
+      "data_rows": 7469,
+      "columns": [
+        "波数 (cm-1)",
+        "反射率 (%)"
+      ],
+      "wavenumber_min_cm-1": 399.6747,
+      "wavenumber_max_cm-1": 4000.122,
+      "missing_wavenumber": 0,
+      "missing_reflectance": 0,
+      "nonfinite_values": 0,
+      "reflectance_min_percent": 0.0,
+      "reflectance_max_percent": 95.38499492
+    },
+    {
+      "file": "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件2.xlsx",
+      "sheet": "Sheet1",
+      "data_rows": 7469,
+      "columns": [
+        "波数 (cm-1)",
+        "反射率 (%)"
+      ],
+      "wavenumber_min_cm-1": 399.6747,
+      "wavenumber_max_cm-1": 4000.122,
+      "missing_wavenumber": 0,
+      "missing_reflectance": 0,
+      "nonfinite_values": 0,
+      "reflectance_min_percent": 0.0,
+      "reflectance_max_percent": 102.7393552
+    },
+    {
+      "file": "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件3.xlsx",
+      "sheet": "Sheet1",
+      "data_rows": 7469,
+      "columns": [
+        "波数 (cm-1)",
+        "反射率 (%)"
+      ],
+      "wavenumber_min_cm-1": 399.6747,
+      "wavenumber_max_cm-1": 4000.122,
+      "missing_wavenumber": 0,
+      "missing_reflectance": 0,
+      "nonfinite_values": 0,
+      "reflectance_min_percent": 0.0,
+      "reflectance_max_percent": 79.8019744
+    },
+    {
+      "file": "C:\\Users\\15389\\Documents\\cumcm-agent\\data\\附件4.xlsx",
+      "sheet": "Sheet1",
+      "data_rows": 7469,
+      "columns": [
+        "波数 (cm-1)",
+        "反射率 (%)"
+      ],
+      "wavenumber_min_cm-1": 399.6747,
+      "wavenumber_max_cm-1": 4000.122,
+      "missing_wavenumber": 0,
+      "missing_reflectance": 0,
+      "nonfinite_values": 0,
+      "reflectance_min_percent": 0.0,
+      "reflectance_max_percent": 91.48944351
+    }
+  ],
+  "missing_inputs": [
+    "各附件对应的入射角 θ",
+    "各附件对应的掺杂载流子浓度 N_d",
+    "外延层折射率色散模型或插值表 n(ν, N_d)",
+    "衬底折射率 n_s"
+  ],
+  "blocking_reason": "既定厚度公式及全光谱模型均依赖 θ 与 n(ν,N_d)；群折射率 n_g 也必须由该色散关系求得。这些参数不能由仅含波数和反射率的单条光谱唯一确定。"
+}

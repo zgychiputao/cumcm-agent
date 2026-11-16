@@ -1,0 +1,44 @@
+{
+  "sections": [
+    {
+      "name": "摘要",
+      "skill": "abstract.md"
+    },
+    {
+      "name": "问题重述",
+      "skill": "problem_restatement_skill.md"
+    },
+    {
+      "name": "问题分析",
+      "skill": "problem_analysis.md"
+    },
+    {
+      "name": "模型假设",
+      "skill": "assumptions.md"
+    },
+    {
+      "name": "符号说明",
+      "skill": "symbols.md"
+    },
+    {
+      "name": "模型建立与求解",
+      "skill": "model_buiding.md"
+    },
+    {
+      "name": "灵敏性分析",
+      "skill": "sensitivity.md"
+    },
+    {
+      "name": "模型评价",
+      "skill": "evaluation.md"
+    },
+    {
+      "name": "参考文献",
+      "skill": "references.md"
+    },
+    {
+      "name": "附录",
+      "skill": "appendix.md"
+    }
+  ]
+}

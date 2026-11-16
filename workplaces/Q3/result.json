@@ -1,0 +1,261 @@
+{
+  "status": "completed",
+  "completed_tasks": [
+    "数据预处理",
+    "双光束与Airy多光束拟合",
+    "模型比较与显著性判定",
+    "厚度计算",
+    "残差评价",
+    "初值敏感性分析",
+    "双角度交叉验证",
+    "正式图表生成"
+  ],
+  "key_calculation_results": [
+    {
+      "file": "附件1.xlsx",
+      "material": "SiC",
+      "incidence_deg": 10.0,
+      "n_assumed": 2.6,
+      "internal_angle_deg": 3.8295074008947974,
+      "top_interface_reflectance": 0.19754483397197425,
+      "bottom_interface_reflectance": "not_identifiable_without_epi/substrate optical constants",
+      "two_beam": {
+        "thickness_um": 7.770845512411764,
+        "metrics": {
+          "rmse": 0.0034483761413360934,
+          "mae": 0.002620760914093484,
+          "r2": 0.9514693114704044,
+          "adjusted_r2": 0.951402349499339,
+          "residual_mean": -1.618974992144679e-12,
+          "residual_variance": 1.1893346117201814e-05,
+          "residual_std": 0.0034486730951485984,
+          "bic": -65780.32474289525
+        },
+        "q_effective": 0.0
+      },
+      "multi_beam": {
+        "thickness_um": 7.770867214757778,
+        "metrics": {
+          "rmse": 0.0034483761379279607,
+          "mae": 0.002620741312958994,
+          "r2": 0.9514693115663331,
+          "adjusted_r2": 0.9513939663539986,
+          "residual_mean": -5.123907631540382e-13,
+          "residual_variance": 1.1893346093692724e-05,
+          "residual_std": 0.003448673091740173,
+          "bic": -65771.65793500833
+        },
+        "q_effective": 7.908206809626533e-28
+      },
+      "rmse_improvement_fraction": 9.883297463291937e-10,
+      "multi_beam_significant": false,
+      "selected_model": "two_beam",
+      "final_thickness_um": 7.770845512411764,
+      "sensitivity_thickness_um": [
+        7.770857307895363,
+        7.770869011001062,
+        7.7708264417465704,
+        7.770845512411764,
+        7.770837141685151,
+        7.7708716369177315,
+        7.770859540170101
+      ],
+      "sensitivity_relative_range": 5.815986330411344e-06,
+      "selected_residual_normality_p": 1.0979178122362667e-130,
+      "figure": "outputs/附件1_fit_residual.png",
+      "fit_data": "outputs/附件1_fit.csv"
+    },
+    {
+      "file": "附件2.xlsx",
+      "material": "SiC",
+      "incidence_deg": 15.0,
+      "n_assumed": 2.6,
+      "internal_angle_deg": 5.713015457573638,
+      "top_interface_reflectance": 0.1976029107539063,
+      "bottom_interface_reflectance": "not_identifiable_without_epi/substrate optical constants",
+      "two_beam": {
+        "thickness_um": 7.737873388045021,
+        "metrics": {
+          "rmse": 0.0036862709025425404,
+          "mae": 0.002818632529404249,
+          "r2": 0.9474080094962882,
+          "adjusted_r2": 0.9473354437970765,
+          "residual_mean": 9.42695685208374e-13,
+          "residual_variance": 1.3590933606678076e-05,
+          "residual_std": 0.0036865883424486217,
+          "bic": -65005.53256239515
+        },
+        "q_effective": 0.0
+      },
+      "multi_beam": {
+        "thickness_um": 7.7378451104426285,
+        "metrics": {
+          "rmse": 0.003686270892689615,
+          "mae": 0.0028186181184469547,
+          "r2": 0.9474080097774313,
+          "adjusted_r2": 0.9473263592837271,
+          "residual_mean": 2.0743327075922103e-13,
+          "residual_variance": 1.359093353402447e-05,
+          "residual_std": 0.003686588332594849,
+          "bic": -64996.8657740725
+        },
+        "q_effective": 1.9592449671715997e-17
+      },
+      "rmse_improvement_fraction": 2.672870658112299e-09,
+      "multi_beam_significant": false,
+      "selected_model": "two_beam",
+      "final_thickness_um": 7.737873388045021,
+      "sensitivity_thickness_um": [
+        7.2811203473862225,
+        7.737876657247789,
+        7.737850334997182,
+        7.737873388045021,
+        7.737841970577469,
+        7.737872646881008,
+        7.737817582693948
+      ],
+      "sensitivity_relative_range": 0.05953077962389468,
+      "selected_residual_normality_p": 1.7212651196072354e-129,
+      "figure": "outputs/附件2_fit_residual.png",
+      "fit_data": "outputs/附件2_fit.csv"
+    },
+    {
+      "file": "附件3.xlsx",
+      "material": "Si",
+      "incidence_deg": 10.0,
+      "n_assumed": 3.42,
+      "internal_angle_deg": 2.910405732714111,
+      "top_interface_reflectance": 0.29977210156620926,
+      "bottom_interface_reflectance": "not_identifiable_without_epi/substrate optical constants",
+      "two_beam": {
+        "thickness_um": 2.926845384954632,
+        "metrics": {
+          "rmse": 0.03341409193247347,
+          "mae": 0.02410872094555859,
+          "r2": 0.3579438184023034,
+          "adjusted_r2": 0.357057918186232,
+          "residual_mean": -9.519406521303767e-09,
+          "residual_variance": 0.0011166938410047456,
+          "residual_std": 0.0334169693569711,
+          "bic": -39404.06795530876
+        },
+        "q_effective": 0.0
+      },
+      "multi_beam": {
+        "thickness_um": 3.426131965690568,
+        "metrics": {
+          "rmse": 0.031603301790130774,
+          "mae": 0.022436214518020456,
+          "r2": 0.4256473593745722,
+          "adjusted_r2": 0.42475566129528486,
+          "residual_mean": 1.2438162306174272e-09,
+          "residual_variance": 0.000998940707579941,
+          "residual_std": 0.0316060232800639,
+          "bic": -40042.488188278294
+        },
+        "q_effective": 0.16867119144340356
+      },
+      "rmse_improvement_fraction": 0.05419240917880171,
+      "multi_beam_significant": true,
+      "selected_model": "multi_beam",
+      "final_thickness_um": 3.426131965690568,
+      "sensitivity_thickness_um": [
+        3.4259490451837316,
+        3.4260425025452483,
+        4.423252271032046,
+        3.426131965690568,
+        4.089498916368296,
+        4.759342524896131,
+        3.433817122259073
+      ],
+      "sensitivity_relative_range": 0.34589914308670494,
+      "selected_residual_normality_p": 4.078847811426098e-85,
+      "figure": "outputs/附件3_fit_residual.png",
+      "fit_data": "outputs/附件3_fit.csv"
+    },
+    {
+      "file": "附件4.xlsx",
+      "material": "Si",
+      "incidence_deg": 15.0,
+      "n_assumed": 3.42,
+      "internal_angle_deg": 4.340184351385214,
+      "top_interface_reflectance": 0.2997864755305012,
+      "bottom_interface_reflectance": "not_identifiable_without_epi/substrate optical constants",
+      "two_beam": {
+        "thickness_um": 3.434194763405535,
+        "metrics": {
+          "rmse": 0.03564292565009053,
+          "mae": 0.02451252195639169,
+          "r2": 0.4031843420528166,
+          "adjusted_r2": 0.4023608640839347,
+          "residual_mean": -1.5138685129350478e-09,
+          "residual_variance": 0.0012706369601532866,
+          "residual_std": 0.03564599500860211,
+          "bic": -38654.11756264095
+        },
+        "q_effective": 0.0
+      },
+      "multi_beam": {
+        "thickness_um": 3.4341768377433683,
+        "metrics": {
+          "rmse": 0.035642925006954734,
+          "mae": 0.024512631474340366,
+          "r2": 0.403184363590527,
+          "adjusted_r2": 0.4022577910999827,
+          "residual_mean": 6.070199047507036e-11,
+          "residual_variance": 0.001270636914298911,
+          "residual_std": 0.03564599436541097,
+          "bic": -38645.45095283692
+        },
+        "q_effective": 1.137290359319797e-93
+      },
+      "rmse_improvement_fraction": 1.804385534829212e-08,
+      "multi_beam_significant": false,
+      "selected_model": "two_beam",
+      "final_thickness_um": 3.434194763405535,
+      "sensitivity_thickness_um": [
+        3.434172508091662,
+        3.4342276433367362,
+        3.4341984509933563,
+        3.434194763405535,
+        4.072203927931184,
+        4.7668736519672565,
+        3.434180332080147
+      ],
+      "sensitivity_relative_range": 0.35866549848325097,
+      "selected_residual_normality_p": 6.460400025581913e-114,
+      "figure": "outputs/附件4_fit_residual.png",
+      "fit_data": "outputs/附件4_fit.csv"
+    }
+  ],
+  "cross_angle_relative_difference": {
+    "Si": 0.002350557935023918,
+    "SiC": 0.004252075826298255
+  },
+  "generated_files": [
+    "compute_q3.py",
+    "finalize_results.py",
+    "outputs/model_comparison.csv",
+    "outputs/table_1_basic_information.csv",
+    "outputs/table_2_model_comparison.csv",
+    "outputs/table_3_final_thickness.csv",
+    "outputs/table_4_cross_angle_validation.csv",
+    "outputs/table_5_sensitivity.csv",
+    "outputs/附件1_fit.csv",
+    "outputs/附件2_fit.csv",
+    "outputs/附件3_fit.csv",
+    "outputs/附件4_fit.csv"
+  ],
+  "generated_figures": [
+    "outputs/附件1_fit_residual.png",
+    "outputs/附件2_fit_residual.png",
+    "outputs/附件3_fit_residual.png",
+    "outputs/附件4_fit_residual.png",
+    "outputs/sensitivity_analysis.png",
+    "outputs/thickness_cross_validation.png"
+  ],
+  "exceptions": [
+    "附件未提供外延层与衬底色散光学常数，底界面R2不能独立辨识。"
+  ],
+  "decision_rule": "多光束模型RMSE至少改善2%、BIC更低且有效q>=0.03时判为显著。"
+}
